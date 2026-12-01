@@ -1,0 +1,6 @@
+{
+  "name": "NOTA MOTORS",
+  "description": "Premium automotive marketplace in Ethiopia. Discover quality SUVs, sedans, luxury cars, 4x4 vehicles, and pickup trucks with NOTA MOTORS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
